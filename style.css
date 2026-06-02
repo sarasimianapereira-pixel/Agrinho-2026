@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte & Sustentável | O Futuro da Agricultura</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <i data-lucide="sprout" class="w-8 h-8 text-emerald-600"></i>
+                <span class="text-xl font-bold tracking-tight text-slate-900">AGRO<span class="text-emerald-600">FORTE</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 font-medium text-slate-600">
+                <a href="#inicio" class="hover:text-emerald-600 transition-colors">Início</a>
+                <a href="#tecnologia" class="hover:text-emerald-600 transition-colors">Tecnologia</a>
+                <a href="#producao" class="hover:text-emerald-600 transition-colors">Produção</a>
+                <a href="#preservacao" class="hover:text-emerald-600 transition-colors">Preservação</a>
+            </nav>
+            <a href="#contato" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-emerald-200">
+                Fale Conosco
+            </a>
+        </div>
+    </header>
+
+    <section id="inicio" class="relative bg-gradient-to-br from-emerald-950 via-slate-900 to-emerald-900 text-white py-24 md:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 mix-blend-overlay bg-[url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=1920')] bg-cover bg-center"></div>
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10 space-y-8">
+            <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide uppercase">
+                O Futuro é Sustentável
+            </span>
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-tight">
+                Agro Forte: Tecnologia que Alimenta, <br class="hidden md:inline">Preservação que Sustenta.
+            </h1>
+            <p class="text-lg md:text-xl text-emerald-100/80 max-w-2xl mx-auto font-light leading-relaxed">
+                Unimos a potência da produção em larga escala com o respeito absoluto ao meio ambiente. Conheça a evolução do campo.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="#tecnologia" class="bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-3.5 rounded-xl font-semibold transition-all shadow-lg shadow-emerald-900/40">
+                    Descobrir Tecnologia
+                </a>
+                <a href="#preservacao" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-3.5 rounded-xl font-semibold transition-all backdrop-blur-sm">
+                    Nosso Compromisso Verde
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 -mt-12 relative z-20">
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 space-y-4">
+                <div class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center text-emerald-600">
+                    <i data-lucide="cpu"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900">Alta Tecnologia</h3>
+                <p class="text-slate-600 leading-relaxed">Drones, IoT e inteligência artificial otimizando cada centímetro de solo e gota de água.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 space-y-4">
+                <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center text-amber-600">
+                    <i data-lucide="tractor"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900">Produção Forte</h3>
+                <p class="text-slate-600 leading-relaxed">Recordes de produtividade para garantir a segurança alimentar global com eficiência máxima.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 space-y-4">
+                <div class="w-12 h-12 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900">Preservação Ativa</h3>
+                <p class="text-slate-600 leading-relaxed">Créditos de carbono, recuperação de nascentes e manejo de solo de forma 100% regenerativa.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+            <div class="inline-flex items-center gap-2 text-emerald-600 font-semibold uppercase tracking-wider text-sm">
+                <i data-lucide="cpu" class="w-4 h-4"></i> Inovação no Campo
+            </div>
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">Agricultura de Precisão 4.0</h2>
+            <p class="text-slate-600 leading-relaxed">
+                A tecnologia não veio para substituir a terra, mas para protegê-la. Através de sensores avançados e monitoramento via satélite, conseguimos aplicar insumos na quantidade exata, evitando desperdícios e reduzindo o impacto ambiental.
+            </p>
+            <ul class="space-y-3 font-medium text-slate-700">
+                <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-emerald-500 w-5 h-5"></i> Redução de 40% no uso de defensivos</li>
+                <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-emerald-500 w-5 h-5"></i> Irrigação inteligente automatizada</li>
+                <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-emerald-500 w-5 h-5"></i> Análise de solo em tempo real</li>
+            </ul>
+        </div>
+        <div class="relative">
+            <div class="absolute inset-0 bg-emerald-600 rounded-3xl rotate-3 scale-95 opacity-10"></div>
+            <img src="https://images.unsplash.com/photo-1560243563-062bfc001d68?auto=format&fit=crop&q=80&w=800" alt="Tecnologia no Campo" class="rounded-3xl shadow-lg relative z-10 w-full object-cover h-[400px]">
+        </div>
+    </section>
+
+    <section id="preservacao" class="bg-slate-900 text-white py-24">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1 relative">
+                <img src="https://images.unsplash.com/photo-1464241353293-5f8157aa4c24?auto=format&fit=crop&q=80&w=800" alt="Preservação Ambiental" class="rounded-3xl shadow-lg w-full object-cover h-[400px]">
+            </div>
+            <div class="space-y-6 order-1 md:order-2">
+                <div class="inline-flex items-center gap-2 text-emerald-400 font-semibold uppercase tracking-wider text-sm">
+                    <i data-lucide="shield" class="w-4 h-4"></i> Sustentabilidade Real
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Produzir mais, ocupando menos espaço.</h2>
+                <p class="text-slate-400 leading-relaxed">
+                    Nosso foco é a verticalização da produção. Através de técnicas de plantio direto e rotação de culturas, aumentamos a colheita por hectare sem a necessidade de novos desmatamentos. Proteger as florestas e as águas é a nossa garantia de futuro.
+                </p>
+                <div class="grid grid-cols-2 gap-6 pt-4">
+                    <div class="border-l-2 border-emerald-500 pl-4">
+                        <span class="block text-3xl font-bold text-white">100%</span>
+                        <span class="text-sm text-slate-400">Áreas de APP protegidas</span>
+                    </div>
+                    <div class="border-l-2 border-emerald-500 pl-4">
+                        <span class="block text-3xl font-bold text-white">Carbono</span>
+                        <span class="text-sm text-slate-400">Meta Neutra até 2030</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="max-w-3xl mx-auto px-6 py-24 text-center space-y-12">
+        <div class="space-y-4">
+            <h2 class="text-3xl font-bold text-slate-900">Junte-se ao Movimento Verde</h2>
+            <p class="text-slate-600 max-w-xl mx-auto">Quer levar a tecnologia sustentável para a sua propriedade ou ser um parceiro comercial? Entre em contato conosco.</p>
+        </div>
+        <form class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 text-left space-y-4" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+            <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-1">Nome</label>
+                    <input type="text" placeholder="Seu nome" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-slate-700 mb-1">E-mail</label>
+                    <input type="email" placeholder="seu@email.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all">
+                </div>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-slate-700 mb-1">Mensagem</label>
+                <textarea rows="4" placeholder="Como podemos ajudar?" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all"></textarea>
+            </div>
+            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 rounded-xl transition-colors shadow-md">
+                Enviar Mensagem
+            </button>
+        </form>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 text-sm py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-2 text-white">
+                <i data-lucide="sprout" class="w-6 h-6 text-emerald-500"></i>
+                <span class="font-bold tracking-tight">AGROFORTE</span>
+            </div>
+            <p>© 2026 AgroForte. Todos os direitos reservados. Produção forte, futuro sustentável.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
